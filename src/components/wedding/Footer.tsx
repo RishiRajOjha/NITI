@@ -7,7 +7,10 @@ export function Footer() {
   return (
     <footer className="relative z-10 overflow-hidden border-t border-gold/25 px-6 py-20 text-center">
       <Halo className="left-1/2 top-1/2 h-[40vmin] w-[40vmin] -translate-x-1/2 -translate-y-1/2" />
-      <Mandala className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 opacity-20" />
+      <Mandala
+        position="absolute"
+        className="left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 opacity-20"
+      />
 
       <motion.div
         initial={{ opacity: 0, y: 28, filter: "blur(8px)" }}
@@ -45,7 +48,7 @@ export function Footer() {
           for {WEDDING.brand}
         </p>
         <p className="mt-4 font-serif text-sm text-muted-foreground">
-          {WEDDING.bride} & {WEDDING.groom} · {WEDDING.dateLabel}
+          {WEDDING.bride} & {WEDDING.groom}
         </p>
         <p className="mt-2 font-sans text-xs text-muted-foreground">{WEDDING.venue}</p>
       </motion.div>

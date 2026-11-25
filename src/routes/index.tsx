@@ -3,7 +3,6 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { Navbar } from "@/components/wedding/Navbar";
 import { Hero } from "@/components/wedding/Hero";
-import { CulturalUnion } from "@/components/wedding/CulturalUnion";
 import { Story } from "@/components/wedding/Story";
 import { GuestGuide } from "@/components/wedding/GuestGuide";
 import { Events } from "@/components/wedding/Events";
@@ -11,7 +10,8 @@ import { Countdown } from "@/components/wedding/Countdown";
 import { Gallery } from "@/components/wedding/Gallery";
 import { Family } from "@/components/wedding/Family";
 import { Venue } from "@/components/wedding/Venue";
-import { Rsvp } from "@/components/wedding/Rsvp";
+import { WeddingPrelude } from "@/components/wedding/WeddingPrelude";
+import { Blessings } from "@/components/wedding/Blessings";
 import { Footer } from "@/components/wedding/Footer";
 import { FloatingActions } from "@/components/wedding/FloatingActions";
 import { InvitationGate } from "@/components/wedding/InvitationGate";
@@ -72,15 +72,15 @@ function Index() {
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
       >
         <Hero />
-        <CulturalUnion />
         <GuestGuide />
         <Story />
+        <WeddingPrelude />
         <Events />
         <Countdown />
         <Gallery />
         <Family />
         <Venue />
-        <Rsvp />
+        <Blessings />
         <Footer />
       </motion.div>
 

@@ -82,9 +82,6 @@ export function Venue() {
                   <MapPin size={18} />
                 </motion.span>
                 <p className="mt-4 font-serif text-base text-foreground/85">{v.address}</p>
-                <p className="mt-2 font-sans text-[0.66rem] uppercase tracking-[0.26em] text-gold">
-                  {v.time}
-                </p>
               </div>
               <div className="relative flex shrink-0 flex-col gap-3 sm:min-w-48">
                 <a

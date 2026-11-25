@@ -16,7 +16,7 @@ function NameReveal({ text, delay }: { text: string; delay: number }) {
           initial={{ opacity: 0, y: 46, rotateX: -80, filter: "blur(8px)" }}
           animate={{ opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)" }}
           transition={{ duration: 1, delay: delay + i * 0.07, ease: EASE }}
-          className="gold-text inline-block"
+          className="inline-block text-[#702d3a] drop-shadow-[0_1px_0_rgba(255,244,218,0.85)]"
         >
           {ch}
         </motion.span>
@@ -68,7 +68,7 @@ export function Hero() {
 
       <motion.div
         style={{ opacity: fade, y: lift }}
-        className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center px-6 text-center"
+        className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center px-6 pt-14 text-center sm:pt-0"
       >
         <motion.p
           initial={{ opacity: 0, y: 18, letterSpacing: "0.9em" }}
@@ -127,28 +127,17 @@ export function Hero() {
           celebrations.
         </motion.p>
 
-        <motion.p
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.8, duration: 1, ease: EASE }}
-          className="mt-7 font-sans text-sm uppercase tracking-[0.34em] text-primary"
-        >
-          {WEDDING.dateLabel}
-        </motion.p>
-
         <motion.button
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.95, duration: 1, ease: EASE }}
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.97 }}
-          onClick={() =>
-            document.getElementById("cultures")?.scrollIntoView({ behavior: "smooth" })
-          }
+          onClick={() => document.getElementById("events")?.scrollIntoView({ behavior: "smooth" })}
           className="group relative mt-11 overflow-hidden rounded-full px-10 py-4 font-sans text-[0.72rem] uppercase tracking-[0.28em] text-primary-foreground"
           style={{ background: "var(--gradient-royal)", boxShadow: "var(--shadow-glow)" }}
         >
-          <span className="relative z-10">Meet Our Two Cultures</span>
+          <span className="relative z-10">Explore Wedding Details</span>
           <span className="shimmer absolute inset-0 opacity-60" />
           <motion.span
             aria-hidden
@@ -161,7 +150,7 @@ export function Hero() {
 
       <motion.div
         style={{ opacity: fade }}
-        className="absolute inset-x-0 bottom-8 z-10 flex flex-col items-center gap-2"
+        className="absolute inset-x-0 bottom-8 z-10 hidden flex-col items-center gap-2 sm:flex"
       >
         <span className="text-[0.6rem] uppercase tracking-[0.4em] text-muted-foreground">
           Scroll

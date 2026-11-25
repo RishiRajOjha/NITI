@@ -5,6 +5,7 @@ export const WEDDING = {
   brideShort: "Aditi",
   groomShort: "Nihar",
   dateLabel: "Saturday, 12 December 2026",
+  dateRange: "10–12 December 2026",
   dateISO: "2026-12-12T19:00:00+05:30",
   venue: "Sadul Club, Bikaner",
 };
@@ -18,7 +19,7 @@ export const NAV_LINKS = [
   { id: "gallery", label: "Our Moments" },
   { id: "family", label: "Family" },
   { id: "venue", label: "Venue" },
-  { id: "rsvp", label: "RSVP" },
+  { id: "blessings", label: "Blessings" },
 ];
 
 export type EventDay = {
@@ -64,22 +65,22 @@ export const EVENT_DAYS: EventDay[] = [
 
 export const STORY = [
   {
-    year: "A warm family welcome",
+    chapter: "A warm family welcome",
     title: "An Auspicious Beginning",
     text: "With the blessings of our families, we warmly invite you to join us in celebrating our wedding.",
   },
   {
-    year: "Thursday · 10 December 2026",
+    chapter: "Thursday · Day One",
     title: "Tilak & Sagai",
     text: "The celebrations begin with family blessings and the engagement ceremony.",
   },
   {
-    year: "Friday · 11 December 2026",
+    chapter: "Friday · Day Two",
     title: "Haldi, Mehendi & Sangeet",
     text: "A day of cherished traditions, colour, music and togetherness.",
   },
   {
-    year: "Saturday · 12 December 2026",
+    chapter: "Saturday · Wedding Day",
     title: "Shubh Vivah",
     text: "Join us in Bikaner as Aditi and Nihar begin their life together.",
   },
@@ -107,7 +108,6 @@ export const VENUES = [
     title: "All Wedding Celebrations",
     place: "Sadul Club",
     address: "Veer Durgadas Circle, Civil Lines, Bikaner, Rajasthan",
-    time: "10–12 December 2026",
     query: "Sadul Club, Veer Durgadas Circle, Civil Lines, Bikaner, Rajasthan",
   },
 ];

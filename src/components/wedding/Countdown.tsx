@@ -27,7 +27,7 @@ export function Countdown() {
       <SectionHeading
         eyebrow="The auspicious day"
         title="Counting Down to Forever"
-        subtitle={`${WEDDING.dateLabel} · 7:00 PM`}
+        subtitle="Until the wedding ceremony begins · 7:00 PM"
       />
 
       {remaining > 0 ? (

@@ -27,7 +27,7 @@ export function Story() {
         <div className="space-y-14">
           {STORY.map((s, i) => (
             <motion.article
-              key={s.year}
+              key={s.chapter}
               initial={{ opacity: 0, y: 44, x: i % 2 === 0 ? -22 : 22, filter: "blur(8px)" }}
               whileInView={{ opacity: 1, y: 0, x: 0, filter: "blur(0px)" }}
               viewport={{ once: true, amount: 0.5 }}
@@ -57,7 +57,7 @@ export function Story() {
 
               <div className="rounded-2xl border border-gold/25 bg-card/90 p-5 shadow-[0_12px_35px_color-mix(in_oklab,var(--gold)_7%,transparent)] backdrop-blur-sm transition-all duration-500 group-hover:-translate-y-1 group-hover:border-gold/50 group-hover:shadow-[0_18px_45px_color-mix(in_oklab,var(--gold)_16%,transparent)] sm:p-6">
                 <p className="inline-flex max-w-full items-center rounded-full border border-gold/30 bg-gold/10 px-3 py-1.5 font-sans text-[0.61rem] uppercase leading-relaxed tracking-[0.18em] text-gold">
-                  {s.year}
+                  {s.chapter}
                 </p>
                 <h3 className="mt-3 text-2xl font-light transition-colors duration-500 group-hover:text-primary">
                   {s.title}

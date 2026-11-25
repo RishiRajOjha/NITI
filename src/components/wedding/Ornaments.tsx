@@ -13,9 +13,15 @@ export function Halo({ className = "" }: { className?: string }) {
 }
 
 /** Rotating dashed mandala rings — the site's signature ornament. */
-export function Mandala({ className = "" }: { className?: string }) {
+export function Mandala({
+  className = "",
+  position = "relative",
+}: {
+  className?: string;
+  position?: "absolute" | "relative";
+}) {
   return (
-    <span aria-hidden className={`pointer-events-none relative block ${className}`}>
+    <span aria-hidden className={`pointer-events-none ${position} block ${className}`}>
       <span className="spin-slow absolute inset-0 rounded-full border border-dashed border-gold/50" />
       <span className="spin-slow-reverse absolute inset-[16%] rounded-full border border-gold/30" />
       <span className="spin-slow absolute inset-[34%] rounded-full border border-dotted border-primary/30" />

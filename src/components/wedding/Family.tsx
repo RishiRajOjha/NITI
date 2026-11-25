@@ -13,7 +13,7 @@ export function Family() {
       <SectionHeading
         eyebrow="With blessings from"
         title="Our Families"
-        subtitle="From Rohtas to Bikaner, two families and their traditions come together."
+        subtitle="With gratitude for the families and friends who have shared this journey."
       />
 
       <div className="grid gap-7 md:grid-cols-2">
@@ -27,7 +27,10 @@ export function Family() {
             whileHover={{ y: -8, rotateY: i === 0 ? 2 : -2 }}
             className="glass-card luxe-hover hover:luxe-hover-on group relative overflow-hidden rounded-[2rem] p-2 text-center shadow-[0_20px_65px_color-mix(in_oklab,var(--gold)_10%,transparent)]"
           >
-            <Mandala className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 opacity-20 transition-opacity duration-500 group-hover:opacity-40" />
+            <Mandala
+              position="absolute"
+              className="-right-10 -top-10 h-48 w-48 opacity-20 transition-opacity duration-500 group-hover:opacity-40"
+            />
             <span className="pointer-events-none absolute inset-3 rounded-[1.6rem] border border-dashed border-gold/35 transition-colors duration-500 group-hover:border-gold/60" />
             <span className="shimmer absolute inset-x-0 top-0 h-px" />
 

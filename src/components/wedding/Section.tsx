@@ -16,9 +16,12 @@ export function SectionHeading({
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount: 0.35 }}
-      className="relative mx-auto mb-16 max-w-2xl text-center"
+      className="relative mx-auto mb-10 max-w-2xl text-center sm:mb-16"
     >
-      <Mandala className="absolute left-1/2 top-1/2 -z-0 h-56 w-56 -translate-x-1/2 -translate-y-1/2 opacity-25" />
+      <Mandala
+        position="absolute"
+        className="left-1/2 top-1/2 -z-0 h-56 w-56 -translate-x-1/2 -translate-y-1/2 opacity-25"
+      />
 
       {eyebrow && (
         <motion.p
@@ -70,7 +73,7 @@ export function Section({
   return (
     <section
       id={id}
-      className={`relative z-10 overflow-hidden px-5 py-24 sm:px-8 lg:py-32 ${className}`}
+      className={`relative z-10 scroll-mt-24 overflow-hidden px-5 py-14 sm:px-8 sm:py-24 lg:py-32 ${className}`}
     >
       {halo && <Halo className="left-1/2 top-0 h-[46vmin] w-[46vmin] -translate-x-1/2" />}
       <div className="relative mx-auto w-full max-w-6xl">{children}</div>

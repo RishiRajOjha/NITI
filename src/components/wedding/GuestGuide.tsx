@@ -4,7 +4,7 @@ import {
   ArrowLeft,
   ArrowRight,
   CalendarPlus,
-  ClipboardCheck,
+  Gift,
   MapPin,
   MousePointer2,
   ScrollText,
@@ -57,12 +57,12 @@ const steps = [
     actionLabel: "Share invitation",
   },
   {
-    title: "Reply to the invitation",
-    text: "Record your attendance in the RSVP section, then confirm directly with the family.",
-    icon: ClipboardCheck,
-    target: "rsvp",
+    title: "Find the family blessing",
+    text: "If you have kindly asked, the blessings section includes a little way to share your good wishes. It is entirely optional.",
+    icon: Gift,
+    target: "blessings",
     action: "navigate",
-    actionLabel: "Go to RSVP",
+    actionLabel: "View blessings",
   },
 ];
 
