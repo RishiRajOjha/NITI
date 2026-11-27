@@ -5,35 +5,6 @@ import { Section, SectionHeading } from "./Section";
 import { EASE, Mandala } from "./Ornaments";
 import { FAMILIES } from "@/lib/wedding";
 
-function FamilyFigure({ bride }: { bride: boolean }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 32 32"
-      fill="none"
-      stroke="currentColor"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      strokeWidth="1.4"
-      className="h-8 w-8"
-    >
-      {bride ? (
-        <>
-          <path d="M16 5a5 5 0 0 0-5 5v2a5 5 0 0 0 10 0v-2a5 5 0 0 0-5-5Z" />
-          <path d="M11 9 8 25h16l-3-16M11 12l-4 3m14-3 4 3M10 20h12M12 25l-2 4m10-4 2 4" />
-          <path d="M12 8c1-3 7-3 8 0" />
-        </>
-      ) : (
-        <>
-          <path d="M11 12a5 5 0 0 1 10 0v1a5 5 0 0 1-10 0v-1Z" />
-          <path d="M9 10c1-5 13-5 14 0l-2-1-2 2-3-2-3 2-2-1-2 1Z" />
-          <path d="M11 18c-4 1-6 4-6 8h22c0-4-2-7-6-8M16 18v8" />
-        </>
-      )}
-    </svg>
-  );
-}
-
 export function Family() {
   const [openFamily, setOpenFamily] = useState<number | null>(null);
 
@@ -70,11 +41,13 @@ export function Family() {
               className="relative z-10 block w-full rounded-[1.6rem] px-6 py-9 outline-none focus-visible:ring-2 focus-visible:ring-gold sm:px-10 sm:py-11"
             >
               <motion.span
-                animate={{ y: [0, -6, 0], rotate: [0, 8, 0] }}
+                animate={{ y: [0, -4, 0] }}
                 transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
                 className="mx-auto grid h-14 w-14 place-items-center rounded-full border border-gold/45 bg-gold/10 text-gold shadow-[0_0_30px_color-mix(in_oklab,var(--gold)_18%,transparent)]"
               >
-                <FamilyFigure bride={i === 0} />
+                <span aria-hidden="true" className="font-display text-2xl font-light leading-none">
+                  {f.monogram}
+                </span>
               </motion.span>
               <p className="mt-5 font-sans text-[0.64rem] uppercase tracking-[0.38em] text-muted-foreground">
                 {f.side}

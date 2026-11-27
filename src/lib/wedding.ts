@@ -81,6 +81,7 @@ export const STORY = [
 export const FAMILIES = [
   {
     side: "Bride Side",
+    monogram: "A",
     name: "Ojha Family",
     heritage: "Rohtas · Bihar",
     parents: "Daughter of Shri Arun Kumar Ojha & Smt. Seema Ojha",
@@ -88,6 +89,7 @@ export const FAMILIES = [
   },
   {
     side: "Groom Side",
+    monogram: "N",
     name: "Chalana Family",
     heritage: "Bikaner · Punjabi",
     parents: "Son of Late Shri Sanjay Chalana & Smt. Aarti Chalana",
