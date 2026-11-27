@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { CalendarPlus, MapPin, Navigation } from "lucide-react";
+import { CalendarPlus, Navigation } from "lucide-react";
 import { Section, SectionHeading } from "./Section";
 import { EASE, Filigree } from "./Ornaments";
 import { VENUES, WEDDING } from "@/lib/wedding";
@@ -67,13 +67,6 @@ export function Venue() {
                 <span className="inline-flex rounded-full border border-gold/30 bg-gold/10 px-3 py-1 font-sans text-[0.6rem] uppercase tracking-[0.2em] text-gold">
                   Bikaner · Rajasthan
                 </span>
-                <motion.span
-                  whileHover={{ rotate: -10, scale: 1.1 }}
-                  transition={{ duration: 0.4, ease: EASE }}
-                  className="grid h-11 w-11 place-items-center rounded-full border border-gold/40 text-gold"
-                >
-                  <MapPin size={18} />
-                </motion.span>
                 <p className="mt-3 font-serif text-base text-foreground/85">{v.address}</p>
               </div>
               <div className="relative flex shrink-0 flex-col gap-3 sm:min-w-48">

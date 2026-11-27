@@ -37,6 +37,9 @@ export function WeddingPrelude() {
           height={768}
           className="aspect-[43/24] w-full object-cover"
         />
+        <figcaption className="absolute left-1/2 top-[91%] w-[48%] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap text-center font-display text-sm leading-tight text-[#702d3a] drop-shadow-[0_1px_0_rgba(255,244,218,0.85)] sm:text-2xl">
+          Nihar Weds Aditi
+        </figcaption>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/35"

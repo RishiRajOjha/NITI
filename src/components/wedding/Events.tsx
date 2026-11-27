@@ -10,11 +10,11 @@ import {
 import { EVENT_DAYS } from "@/lib/wedding";
 import { EASE } from "./Ornaments";
 import { Section, SectionHeading } from "./Section";
-import dayOneArt from "@/assets/event-day-one.jpg";
+import tilakArt from "@/assets/tilak-ceremony.jpg";
 import dayTwoArt from "@/assets/event-day-two.jpg";
-import dayThreeArt from "@/assets/event-day-three.jpg";
+import shubhVivahArt from "@/assets/shubh-vivah.jpg";
 
-const eventArtwork = [dayOneArt, dayTwoArt, dayThreeArt];
+const eventArtwork = [tilakArt, dayTwoArt, shubhVivahArt];
 
 const eventIcons = [Sparkles, Flower2, Music2, Heart];
 

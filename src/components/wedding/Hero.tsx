@@ -79,15 +79,6 @@ export function Hero() {
           {WEDDING.brand}
         </motion.p>
 
-        <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.32, duration: 1, ease: EASE }}
-          className="mt-4 font-serif text-xs italic tracking-[0.12em] text-primary/90 sm:text-sm"
-        >
-          When Rohtas Wale Meet Bikaner Wale
-        </motion.p>
-
         <h1
           style={{ perspective: 900 }}
           aria-label="Aditi ♥ Nihar"

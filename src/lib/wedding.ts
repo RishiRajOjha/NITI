@@ -89,7 +89,7 @@ export const FAMILIES = [
   {
     side: "Groom Side",
     name: "Chalana Family",
-    heritage: "Bikaner · Punjabi Family",
+    heritage: "Bikaner · Punjabi",
     parents: "Son of Late Shri Sanjay Chalana & Smt. Aarti Chalana",
     text: "The Chalana family welcomes you to celebrate Nihar and the union of our families",
   },
