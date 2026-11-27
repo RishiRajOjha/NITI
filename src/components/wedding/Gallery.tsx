@@ -8,51 +8,28 @@ import {
   CarouselItem,
   type CarouselApi,
 } from "@/components/ui/carousel";
-import photo1 from "@/assets/couple-01.jpeg";
-import photo3 from "@/assets/couple-03.jpeg";
-import photo4 from "@/assets/couple-04.jpeg";
-import photo5 from "@/assets/couple-05.jpeg";
-import photo6 from "@/assets/couple-06.jpeg";
-import photo7 from "@/assets/couple-07.jpeg";
-import photo8 from "@/assets/couple-08.jpeg";
-import photo9 from "@/assets/couple-09.jpeg";
-import photo10 from "@/assets/couple-10.jpeg";
-import photo11 from "@/assets/couple-11.jpeg";
-import photo12 from "@/assets/couple-12.jpeg";
+import photo1 from "@/assets/memory-01.jpg";
+import photo2 from "@/assets/memory-02.jpg";
+import photo3 from "@/assets/memory-03.jpg";
+import photo4 from "@/assets/memory-04.jpg";
+import photo5 from "@/assets/memory-05.jpg";
+import photo6 from "@/assets/memory-06.jpg";
+import photo7 from "@/assets/memory-07.jpg";
 
 const IMAGES = [
-  { src: photo1, alt: "Aditi and Nihar sharing a relaxed sunset moment", h: "h-[420px]" },
-  { src: photo6, alt: "Aditi and Nihar beneath festive lights", h: "h-[420px]" },
-  { src: photo10, alt: "Aditi and Nihar in elegant black evening outfits", h: "h-[420px]" },
-  { src: photo3, alt: "Aditi and Nihar celebrating with family", h: "h-[380px]" },
-  { src: photo8, alt: "Aditi and Nihar sharing a candid mirror selfie", h: "h-[420px]" },
-  { src: photo12, alt: "Aditi and Nihar sharing a quiet moment", h: "h-[420px]" },
-  { src: photo4, alt: "Aditi and Nihar together at golden hour", h: "h-[420px]" },
-  { src: photo9, alt: "Aditi and Nihar silhouetted against the evening sky", h: "h-[420px]" },
-  { src: photo7, alt: "A collage of memories of Aditi and Nihar", h: "h-[480px]" },
-  { src: photo5, alt: "Aditi and Nihar smiling together outdoors", h: "h-[400px]" },
-  { src: photo11, alt: "Aditi and Nihar together in a sunlit garden", h: "h-[420px]" },
+  { src: photo1, alt: "Aditi and Nihar sharing a quiet moment outdoors" },
+  { src: photo2, alt: "Aditi and Nihar celebrating with family" },
+  { src: photo3, alt: "Aditi and Nihar together by an arched doorway" },
+  { src: photo4, alt: "Aditi and Nihar enjoying an evening together" },
+  { src: photo5, alt: "Aditi and Nihar dressed for a celebration" },
+  { src: photo6, alt: "Aditi and Nihar standing together outdoors" },
+  { src: photo7, alt: "Aditi and Nihar in festive pink attire" },
 ];
 
 export function Gallery() {
   const [active, setActive] = useState<number | null>(null);
   const [carouselApi, setCarouselApi] = useState<CarouselApi>();
-  const [activePhoto, setActivePhoto] = useState(0);
   const handleCarouselApi = useCallback((api: CarouselApi) => setCarouselApi(api), []);
-
-  useEffect(() => {
-    if (!carouselApi) return;
-
-    const updateActivePhoto = () => setActivePhoto(carouselApi.selectedScrollSnap());
-    updateActivePhoto();
-    carouselApi.on("select", updateActivePhoto);
-    carouselApi.on("reInit", updateActivePhoto);
-
-    return () => {
-      carouselApi.off("select", updateActivePhoto);
-      carouselApi.off("reInit", updateActivePhoto);
-    };
-  }, [carouselApi]);
 
   useEffect(() => {
     if (active === null) return;
@@ -78,22 +55,10 @@ export function Gallery() {
   return (
     <Section id="gallery">
       <SectionHeading
-        eyebrow="Little pieces of our story"
+        eyebrow="The story so far"
         title="Our Moments"
-        subtitle="Swipe through our favourite moments. Tap a photo to see it up close."
+        subtitle="A little glimpse into the moments, smiles and memories that brought them here"
       />
-
-      <div className="mb-8 flex justify-center">
-        <motion.span
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          className="inline-flex items-center gap-2 rounded-full border border-gold/35 bg-gold/5 px-5 py-2 font-sans text-[0.65rem] uppercase tracking-[0.24em] text-gold"
-        >
-          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-gold" />
-          {IMAGES.length} favourite moments
-        </motion.span>
-      </div>
 
       <Carousel
         opts={{ align: "start", loop: true }}
@@ -102,11 +67,7 @@ export function Gallery() {
       >
         <CarouselContent className="ml-0">
           {IMAGES.map((img, i) => (
-            <CarouselItem
-              key={img.alt}
-              aria-label={`Photo ${i + 1} of ${IMAGES.length}: ${img.alt}`}
-              className="basis-full pl-0"
-            >
+            <CarouselItem key={img.alt} aria-label={img.alt} className="basis-full pl-0">
               <motion.button
                 initial={{ opacity: 0, y: 24, scale: 0.98 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
@@ -120,17 +81,8 @@ export function Gallery() {
                   src={img.src}
                   alt={img.alt}
                   loading="lazy"
-                  className={`w-full ${img.h} object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105`}
+                  className="h-[min(70vh,620px)] w-full object-contain transition-transform duration-[1200ms] ease-out group-hover:scale-[1.02]"
                 />
-                <span className="absolute inset-0 bg-gradient-to-t from-[#35121c]/65 via-transparent to-transparent" />
-                <span className="absolute bottom-5 left-5 text-left">
-                  <span className="block font-display text-xl text-white sm:text-2xl">
-                    Aditi & Nihar
-                  </span>
-                  <span className="mt-1 block font-sans text-[0.58rem] uppercase tracking-[0.22em] text-white/80">
-                    Moment {String(i + 1).padStart(2, "0")}
-                  </span>
-                </span>
                 <span className="shimmer pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-40" />
                 <span className="pointer-events-none absolute inset-3 rounded-[1.4rem] border border-dashed border-gold/0 transition-colors duration-500 group-hover:border-gold/50" />
               </motion.button>
@@ -147,13 +99,6 @@ export function Gallery() {
           >
             <ArrowLeft size={17} />
           </button>
-          <span
-            aria-live="polite"
-            aria-atomic="true"
-            className="min-w-16 text-center font-sans text-xs uppercase tracking-[0.22em] text-muted-foreground"
-          >
-            {String(activePhoto + 1).padStart(2, "0")} / {String(IMAGES.length).padStart(2, "0")}
-          </span>
           <button
             type="button"
             aria-label="Next photo"
@@ -163,9 +108,6 @@ export function Gallery() {
             <ArrowRight size={17} />
           </button>
         </div>
-        <p className="mt-3 text-center font-sans text-[0.62rem] uppercase tracking-[0.2em] text-muted-foreground">
-          Swipe or use the arrows to browse
-        </p>
       </Carousel>
 
       <AnimatePresence>
@@ -214,12 +156,6 @@ export function Gallery() {
                 alt={IMAGES[active]!.alt}
                 className="max-h-[78vh] max-w-full rounded-2xl border border-gold/30 object-contain shadow-2xl"
               />
-              <p className="mt-4 text-center font-serif text-sm text-white/90">
-                {IMAGES[active]!.alt}
-              </p>
-              <p className="mt-1 font-sans text-[0.62rem] uppercase tracking-[0.24em] text-gold">
-                {active + 1} / {IMAGES.length}
-              </p>
             </motion.div>
             <button
               type="button"

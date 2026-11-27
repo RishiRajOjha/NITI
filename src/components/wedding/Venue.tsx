@@ -3,7 +3,7 @@ import { CalendarPlus, MapPin, Navigation } from "lucide-react";
 import { Section, SectionHeading } from "./Section";
 import { EASE, Filigree } from "./Ornaments";
 import { VENUES, WEDDING } from "@/lib/wedding";
-import venuePhoto from "@/assets/sadul-club.jpeg";
+import venuePhoto from "@/assets/sadul-club-venue.jpg";
 
 function addToCalendar() {
   const venue = VENUES[0]!;
@@ -15,7 +15,7 @@ function addToCalendar() {
     "DTSTART;TZID=Asia/Kolkata:20261212T173000",
     "DTEND;TZID=Asia/Kolkata:20261213T033000",
     `LOCATION:${venue.place}, ${venue.address}`,
-    "DESCRIPTION:Join us for the wedding celebrations of Aditi and Nihar in Bikaner.\\nBaraat and Dwar Puja: 5:30 PM. Wedding: 7:00 PM. Wedding feast: 7:30 PM. Late-night rites continue until 3:30 AM.",
+    "DESCRIPTION:Join us for the wedding celebrations of Aditi and Nihar in Bikaner\\nBaraat and Dwar Puja: 5:30 PM · Wedding: 7:00 PM · Wedding feast: 7:30 PM · Late-night rites continue until 3:30 AM",
     "END:VEVENT",
     "END:VCALENDAR",
   ].join("\r\n");
@@ -33,7 +33,7 @@ export function Venue() {
       <SectionHeading
         eyebrow="Where to find us"
         title="Our Venue"
-        subtitle="All wedding functions will take place at Sadul Club in Bikaner."
+        subtitle="All wedding functions will take place at Sadul Club in Bikaner"
       />
 
       <div className="mx-auto grid max-w-3xl gap-7">
@@ -47,26 +47,16 @@ export function Venue() {
             whileHover={{ y: -8 }}
             className="glass-card luxe-hover hover:luxe-hover-on group relative overflow-hidden rounded-[2rem]"
           >
-            <div className="relative h-64 overflow-hidden sm:h-80">
+            <div className="relative aspect-[16/9] overflow-hidden">
               <motion.img
                 src={venuePhoto}
-                alt="Sadul Club, the wedding celebration venue in Bikaner"
+                alt="Sadul Club in Bikaner, Rajasthan"
                 initial={{ scale: 1.08 }}
                 whileInView={{ scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 1.1, ease: EASE }}
-                className="h-full w-full object-cover object-[center_66%] transition-transform duration-700 group-hover:scale-105"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/20" />
-              <span className="absolute left-5 top-5 rounded-full border border-white/35 bg-black/25 px-4 py-2 font-sans text-[0.6rem] uppercase tracking-[0.24em] text-white backdrop-blur-md sm:left-7 sm:top-7">
-                Bikaner · Rajasthan
-              </span>
-              <div className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8">
-                <p className="font-sans text-[0.62rem] uppercase tracking-[0.3em] text-white/75">
-                  Our wedding venue
-                </p>
-                <h3 className="mt-1 font-display text-4xl font-light sm:text-5xl">Sadul Club</h3>
-              </div>
             </div>
 
             <div className="relative flex flex-col gap-6 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
@@ -74,6 +64,9 @@ export function Venue() {
               <span className="shimmer absolute inset-x-0 top-0 h-px opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
               <div className="relative min-w-0">
+                <span className="inline-flex rounded-full border border-gold/30 bg-gold/10 px-3 py-1 font-sans text-[0.6rem] uppercase tracking-[0.2em] text-gold">
+                  Bikaner · Rajasthan
+                </span>
                 <motion.span
                   whileHover={{ rotate: -10, scale: 1.1 }}
                   transition={{ duration: 0.4, ease: EASE }}
@@ -81,7 +74,7 @@ export function Venue() {
                 >
                   <MapPin size={18} />
                 </motion.span>
-                <p className="mt-4 font-serif text-base text-foreground/85">{v.address}</p>
+                <p className="mt-3 font-serif text-base text-foreground/85">{v.address}</p>
               </div>
               <div className="relative flex shrink-0 flex-col gap-3 sm:min-w-48">
                 <a

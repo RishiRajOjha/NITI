@@ -43,7 +43,7 @@ export function Hero() {
           height={1280}
           className="h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-background/25 dark:bg-background/70" />
+        <div className="absolute inset-0 bg-background/25" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-transparent to-background" />
         {/* vignette for a framed, cinematic feel */}
         <div
@@ -90,13 +90,15 @@ export function Hero() {
 
         <h1
           style={{ perspective: 900 }}
-          className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-5xl font-light leading-[1.05] tracking-tight sm:text-7xl lg:text-8xl"
+          aria-label="Aditi ♥ Nihar"
+          className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-4xl font-light leading-[1.05] tracking-tight sm:gap-x-5 sm:text-6xl lg:text-7xl"
         >
           <NameReveal text="Aditi" delay={0.4} />
           <motion.span
             initial={{ opacity: 0, scale: 0 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.9, duration: 0.8, ease: EASE }}
+            aria-hidden="true"
             className="inline-flex"
           >
             <motion.span
@@ -123,8 +125,8 @@ export function Hero() {
           transition={{ delay: 1.65, duration: 1, ease: EASE }}
           className="mt-8 max-w-md font-serif text-base leading-relaxed text-foreground/80 sm:text-lg"
         >
-          With the blessings of our families, we invite you to join us in Bikaner for our wedding
-          celebrations.
+          We are so happy to bring our families together in Bikaner and would love to have you
+          celebrate this special occasion with us
         </motion.p>
 
         <motion.button
@@ -137,7 +139,7 @@ export function Hero() {
           className="group relative mt-11 overflow-hidden rounded-full px-10 py-4 font-sans text-[0.72rem] uppercase tracking-[0.28em] text-primary-foreground"
           style={{ background: "var(--gradient-royal)", boxShadow: "var(--shadow-glow)" }}
         >
-          <span className="relative z-10">Explore Wedding Details</span>
+          <span className="relative z-10">View Wedding Invitation</span>
           <span className="shimmer absolute inset-0 opacity-60" />
           <motion.span
             aria-hidden

@@ -1,5 +1,5 @@
 export const WEDDING = {
-  brand: "NiTi Wedding",
+  brand: "NiTi Ki Shaadi",
   bride: "Aditi Ojha",
   groom: "Nihar Chalana",
   brideShort: "Aditi",
@@ -12,13 +12,10 @@ export const WEDDING = {
 
 export const NAV_LINKS = [
   { id: "home", label: "Home" },
-  { id: "guide", label: "Guest Guide" },
-  { id: "story", label: "Celebration" },
-  { id: "events", label: "Events" },
-  { id: "countdown", label: "Countdown" },
-  { id: "gallery", label: "Our Moments" },
-  { id: "family", label: "Family" },
-  { id: "venue", label: "Venue" },
+  { id: "family", label: "Our Story" },
+  { id: "events", label: "Celebrations" },
+  { id: "venue", label: "Guest Guide" },
+  { id: "gallery", label: "Gallery" },
   { id: "blessings", label: "Blessings" },
 ];
 
@@ -65,24 +62,19 @@ export const EVENT_DAYS: EventDay[] = [
 
 export const STORY = [
   {
-    chapter: "A warm family welcome",
-    title: "An Auspicious Beginning",
-    text: "With the blessings of our families, we warmly invite you to join us in celebrating our wedding.",
-  },
-  {
     chapter: "Thursday · Day One",
     title: "Tilak & Sagai",
-    text: "The celebrations begin with family blessings and the engagement ceremony.",
+    text: "The celebrations begin with family blessings and the engagement ceremony",
   },
   {
     chapter: "Friday · Day Two",
     title: "Haldi, Mehendi & Sangeet",
-    text: "A day of cherished traditions, colour, music and togetherness.",
+    text: "A day of colour, cherished traditions, music and togetherness",
   },
   {
-    chapter: "Saturday · Wedding Day",
+    chapter: "Saturday · Day Three",
     title: "Shubh Vivah",
-    text: "Join us in Bikaner as Aditi and Nihar begin their life together.",
+    text: "Join us in Bikaner as the wedding celebrations reach their most special moment",
   },
 ];
 
@@ -92,14 +84,14 @@ export const FAMILIES = [
     name: "Ojha Family",
     heritage: "Rohtas · Bihar",
     parents: "Daughter of Shri Arun Kumar Ojha & Smt. Seema Ojha",
-    text: "The Ojha family warmly invites you to bless Aditi and share in the joy of this auspicious occasion.",
+    text: "The Ojha family warmly invites you to bless Aditi and share in the joy of this auspicious occasion",
   },
   {
     side: "Groom Side",
     name: "Chalana Family",
     heritage: "Bikaner · Punjabi Family",
     parents: "Son of Late Shri Sanjay Chalana & Smt. Aarti Chalana",
-    text: "The Chalana family welcomes you to celebrate Nihar and the union of our families.",
+    text: "The Chalana family welcomes you to celebrate Nihar and the union of our families",
   },
 ];
 

@@ -14,7 +14,7 @@ export function Story() {
       <SectionHeading
         eyebrow="With the blessings of our families"
         title="The Wedding Celebration"
-        subtitle="A joyous gathering of two families, shared through the traditions and festivities of our wedding."
+        subtitle="Three days filled with traditions, laughter, music and moments to cherish"
       />
 
       <div ref={ref} className="relative z-10 mx-auto max-w-3xl">

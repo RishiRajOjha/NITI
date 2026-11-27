@@ -27,7 +27,7 @@ export function Footer() {
           ❖
         </motion.span>
         <p className="mt-6 font-display text-3xl font-light gold-text">
-          Thank you for being part of our celebration.
+          Thank you for being part of our celebration
         </p>
         <motion.div
           initial={{ scaleX: 0 }}

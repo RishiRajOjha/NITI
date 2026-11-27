@@ -4,7 +4,6 @@ import { motion } from "motion/react";
 import { Navbar } from "@/components/wedding/Navbar";
 import { Hero } from "@/components/wedding/Hero";
 import { Story } from "@/components/wedding/Story";
-import { GuestGuide } from "@/components/wedding/GuestGuide";
 import { Events } from "@/components/wedding/Events";
 import { Countdown } from "@/components/wedding/Countdown";
 import { Gallery } from "@/components/wedding/Gallery";
@@ -18,9 +17,9 @@ import { InvitationGate } from "@/components/wedding/InvitationGate";
 import { ScrollProgress } from "@/components/wedding/ScrollProgress";
 import { Fireflies, Petals } from "@/components/wedding/Particles";
 
-const TITLE = "Rohtas Wale Meet Bikaner Wale · Aditi & Nihar";
+const TITLE = "NiTi Ki Shaadi · Nihar & Aditi";
 const DESCRIPTION =
-  "Bihari and Punjabi families come together in Bikaner to celebrate Aditi Ojha and Nihar Chalana, 10–12 December 2026. View the schedule, venue and guest guide.";
+  "A Bihari and Punjabi family celebration in Bikaner for Nihar Chalana and Aditi Ojha, 10–12 December 2026";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -38,7 +37,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Event",
-          name: "Aditi & Nihar Wedding Celebrations",
+          name: "NiTi Ki Shaadi",
           startDate: "2026-12-10",
           endDate: "2026-12-13",
           eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
@@ -72,7 +71,6 @@ function Index() {
         transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
       >
         <Hero />
-        <GuestGuide />
         <Story />
         <WeddingPrelude />
         <Events />

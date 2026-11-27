@@ -25,9 +25,9 @@ export function Countdown() {
   return (
     <Section id="countdown" className="py-20 sm:py-24">
       <SectionHeading
-        eyebrow="The auspicious day"
-        title="Counting Down to Forever"
-        subtitle="Until the wedding ceremony begins · 7:00 PM"
+        eyebrow="12th December, 2026"
+        title="The Wait Is Almost Over"
+        subtitle="The Wedding Ceremonies begin at 7:00 PM"
       />
 
       {remaining > 0 ? (
@@ -55,7 +55,7 @@ export function Countdown() {
           })}
         </div>
       ) : (
-        <p className="text-center font-display text-2xl text-gold">Today is the day!</p>
+        <p className="text-center font-display text-2xl text-gold">Today is the day</p>
       )}
     </Section>
   );

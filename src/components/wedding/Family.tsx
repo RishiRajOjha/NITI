@@ -1,9 +1,38 @@
 import { AnimatePresence, motion } from "motion/react";
-import { Flower2, Heart, Sparkles } from "lucide-react";
+import { Heart, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { Section, SectionHeading } from "./Section";
 import { EASE, Mandala } from "./Ornaments";
 import { FAMILIES } from "@/lib/wedding";
+
+function FamilyFigure({ bride }: { bride: boolean }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 32 32"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.4"
+      className="h-8 w-8"
+    >
+      {bride ? (
+        <>
+          <path d="M16 5a5 5 0 0 0-5 5v2a5 5 0 0 0 10 0v-2a5 5 0 0 0-5-5Z" />
+          <path d="M11 9 8 25h16l-3-16M11 12l-4 3m14-3 4 3M10 20h12M12 25l-2 4m10-4 2 4" />
+          <path d="M12 8c1-3 7-3 8 0" />
+        </>
+      ) : (
+        <>
+          <path d="M11 12a5 5 0 0 1 10 0v1a5 5 0 0 1-10 0v-1Z" />
+          <path d="M9 10c1-5 13-5 14 0l-2-1-2 2-3-2-3 2-2-1-2 1Z" />
+          <path d="M11 18c-4 1-6 4-6 8h22c0-4-2-7-6-8M16 18v8" />
+        </>
+      )}
+    </svg>
+  );
+}
 
 export function Family() {
   const [openFamily, setOpenFamily] = useState<number | null>(null);
@@ -11,9 +40,9 @@ export function Family() {
   return (
     <Section id="family">
       <SectionHeading
-        eyebrow="With blessings from"
-        title="Our Families"
-        subtitle="With gratitude for the families and friends who have shared this journey."
+        eyebrow="With love"
+        title="Meet The Families"
+        subtitle="Behind every new beginning there are the people, stories and relationships that make it special and here's a little introduction to the families bringing this occasion to life"
       />
 
       <div className="grid gap-7 md:grid-cols-2">
@@ -45,7 +74,7 @@ export function Family() {
                 transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
                 className="mx-auto grid h-14 w-14 place-items-center rounded-full border border-gold/45 bg-gold/10 text-gold shadow-[0_0_30px_color-mix(in_oklab,var(--gold)_18%,transparent)]"
               >
-                <Flower2 size={26} />
+                <FamilyFigure bride={i === 0} />
               </motion.span>
               <p className="mt-5 font-sans text-[0.64rem] uppercase tracking-[0.38em] text-muted-foreground">
                 {f.side}

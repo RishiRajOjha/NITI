@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { NAV_LINKS, WEDDING } from "@/lib/wedding";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [dark, setDark] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -14,10 +13,6 @@ export function Navbar() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", dark);
-  }, [dark]);
 
   const go = (id: string) => {
     setOpen(false);
@@ -38,38 +33,33 @@ export function Navbar() {
           scrolled ? "glass-card" : "border border-transparent"
         }`}
       >
-        <button
-          onClick={() => go("home")}
-          className="flex min-w-0 items-center gap-2 text-left"
-          aria-label="Go to top"
-        >
-          <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-gold/50 font-display text-sm text-gold">
-            N
-          </span>
-          <span className="truncate font-display text-lg tracking-wide">{WEDDING.brand}</span>
-        </button>
+        <div className="flex min-w-0 items-center gap-4 lg:gap-5">
+          <button
+            onClick={() => go("home")}
+            className="flex min-w-0 items-center gap-2 text-left"
+            aria-label="Go to top"
+          >
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-gold/50 font-display text-sm text-gold">
+              N
+            </span>
+            <span className="truncate font-display text-lg tracking-wide">{WEDDING.brand}</span>
+          </button>
 
-        <div className="hidden items-center gap-7 lg:flex">
-          {NAV_LINKS.map((l) => (
-            <button
-              key={l.id}
-              onClick={() => go(l.id)}
-              className="group relative font-sans text-[0.74rem] uppercase tracking-[0.18em] text-muted-foreground transition-colors hover:text-foreground"
-            >
-              {l.label}
-              <span className="absolute -bottom-1 left-0 h-px w-full origin-right scale-x-0 bg-gold transition-transform duration-300 group-hover:origin-left group-hover:scale-x-100" />
-            </button>
-          ))}
+          <div className="hidden items-center gap-5 lg:flex">
+            {NAV_LINKS.map((l) => (
+              <button
+                key={l.id}
+                onClick={() => go(l.id)}
+                className="group relative whitespace-nowrap font-sans text-[0.7rem] uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground"
+              >
+                {l.label}
+                <span className="absolute -bottom-1 left-0 h-px w-full origin-right scale-x-0 bg-gold transition-transform duration-300 group-hover:origin-left group-hover:scale-x-100" />
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="flex shrink-0 items-center gap-2">
-          <button
-            onClick={() => setDark((d) => !d)}
-            aria-label="Toggle theme"
-            className="grid h-9 w-9 place-items-center rounded-full border border-gold/40 text-gold transition-colors hover:bg-gold/10"
-          >
-            {dark ? <Sun size={16} /> : <Moon size={16} />}
-          </button>
           <button
             onClick={() => setOpen((o) => !o)}
             aria-label="Toggle menu"

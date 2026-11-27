@@ -141,7 +141,7 @@ export function InvitationGate({ onOpen }: { onOpen: () => void }) {
                 animate={{ opacity: 1, y: 0, rotateX: 0, scale: 1 }}
                 transition={{ duration: 1.2, delay: 0.35, ease }}
                 style={{ perspective: 1200 }}
-                className="glass-card relative z-10 max-h-[calc(100svh-1rem)] w-full max-w-md overflow-y-auto rounded-[2rem] px-5 py-5 text-center sm:max-h-[calc(100svh-2rem)] sm:px-10 sm:py-10"
+                className="glass-card relative z-10 max-h-[calc(100svh-1rem)] w-full max-w-xl overflow-y-auto rounded-[2rem] px-5 py-4 text-center sm:max-h-[calc(100svh-2rem)] sm:px-10 sm:py-6"
               >
                 <span className="shimmer absolute inset-x-0 top-0 h-px" />
                 <span className="shimmer absolute inset-x-0 bottom-0 h-px" />
@@ -172,14 +172,14 @@ export function InvitationGate({ onOpen }: { onOpen: () => void }) {
                   />
                 ))}
 
-                <motion.div {...rise(0.15)} className="mx-auto mb-4 sm:mb-5">
+                <motion.div {...rise(0.15)} className="mx-auto mb-2">
                   <p className="font-serif text-xs tracking-[0.18em] text-gold">
                     ॥ श्री गणेशाय नमः ॥
                   </p>
-                  <div className="relative mx-auto mt-4 h-24 w-20 overflow-hidden rounded-t-full border border-gold/60 p-1 shadow-[0_0_30px_color-mix(in_oklab,var(--gold)_22%,transparent)] sm:mt-5 sm:h-32 sm:w-28">
+                  <div className="relative mx-auto mt-2 h-40 w-32 overflow-hidden rounded-t-full border border-gold/60 p-1 shadow-[0_0_30px_color-mix(in_oklab,var(--gold)_22%,transparent)] sm:mt-4 sm:h-48 sm:w-40">
                     <img
                       src={couplePortrait}
-                      alt="Aditi and Nihar in their wedding attire"
+                      alt="Nihar and Aditi in their wedding attire"
                       className="h-full w-full rounded-t-full object-cover object-top"
                     />
                   </div>
@@ -189,14 +189,14 @@ export function InvitationGate({ onOpen }: { onOpen: () => void }) {
                   {...rise(d("eyebrow"))}
                   className="font-sans text-[0.6rem] uppercase tracking-[0.45em] text-muted-foreground"
                 >
-                  A Bihari–Punjabi family celebration
+                  A BIHARI AND PUNJABI FAMILY CELEBRATION
                 </motion.p>
 
-                <motion.h1
+                <motion.p
                   {...rise(d("names"))}
-                  className="mt-4 font-display text-3xl font-light leading-tight text-[#702d3a] drop-shadow-[0_1px_0_rgba(255,244,218,0.85)] sm:mt-6 sm:text-5xl"
+                  className="mt-4 font-display text-2xl font-light leading-tight text-[#702d3a] drop-shadow-[0_1px_0_rgba(255,244,218,0.85)] sm:mt-5 sm:text-4xl"
                 >
-                  Aditi{" "}
+                  Nihar{" "}
                   <motion.span
                     animate={{ scale: [1, 1.22, 1] }}
                     transition={{ repeat: Infinity, duration: 1.9, ease: "easeInOut" }}
@@ -204,27 +204,29 @@ export function InvitationGate({ onOpen }: { onOpen: () => void }) {
                   >
                     ❤
                   </motion.span>{" "}
-                  Nihar
-                </motion.h1>
+                  Aditi
+                </motion.p>
 
                 <motion.div
                   initial={{ scaleX: 0, opacity: 0 }}
                   animate={{ scaleX: 1, opacity: 0.8 }}
                   transition={{ duration: 1, delay: d("rule"), ease }}
-                  className="gold-rule mx-auto my-5 w-24 origin-center sm:my-7"
+                  className="gold-rule mx-auto my-4 w-24 origin-center sm:my-5"
                 />
 
                 <motion.p
                   {...rise(d("body"))}
                   className="font-serif text-sm leading-relaxed text-foreground/80"
                 >
-                  With the blessings of our families, please join us for the wedding celebrations of{" "}
-                  {WEDDING.brideShort} and {WEDDING.groomShort}.
+                  From little moments to a lifetime of togetherness, a beautiful new chapter is
+                  about to unfold and we can&apos;t imagine celebrating it without our favourite
+                  people, so come share the love, laughter and happiness as {WEDDING.groomShort} and{" "}
+                  {WEDDING.brideShort} begin their journey together
                 </motion.p>
 
                 <motion.p
                   {...rise(d("date"))}
-                  className="mt-4 font-sans text-xs uppercase tracking-[0.18em] text-primary sm:mt-6 sm:tracking-[0.32em]"
+                  className="mt-3 font-sans text-xs uppercase tracking-[0.18em] text-primary sm:mt-4 sm:tracking-[0.32em]"
                 >
                   {WEDDING.dateLabel}
                 </motion.p>
@@ -234,10 +236,10 @@ export function InvitationGate({ onOpen }: { onOpen: () => void }) {
                   onClick={reveal}
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.97 }}
-                  className="group relative mt-7 w-full overflow-hidden rounded-full px-8 py-3 font-sans text-[0.7rem] uppercase tracking-[0.3em] text-primary-foreground sm:mt-10 sm:py-4"
+                  className="group relative mt-4 w-full overflow-hidden rounded-full px-8 py-3 font-sans text-[0.7rem] uppercase tracking-[0.3em] text-primary-foreground sm:mt-6 sm:py-4"
                   style={{ background: "var(--gradient-royal)", boxShadow: "var(--shadow-glow)" }}
                 >
-                  <span className="relative z-10">Open Invitation</span>
+                  <span className="relative z-10">VIEW WEDDING INVITATION</span>
                   <span className="shimmer absolute inset-0 opacity-60" />
                   <motion.span
                     aria-hidden
